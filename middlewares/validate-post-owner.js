@@ -1,6 +1,6 @@
 'use strict'
 
-import Post from '../src/Post/post.model.js';
+import Post from '../src/post/post.model.js';
 
 export const validatePostOwner = async (req, res, next) => {
     try {

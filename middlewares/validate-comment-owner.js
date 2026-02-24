@@ -1,6 +1,6 @@
 'use strict'
 
-import Comment from '../src/Comment/comment.model.js';
+import Comment from '../src/comment/comment.model.js';
 
 export const validateCommentOwner = async (req, res, next) => {
     try {

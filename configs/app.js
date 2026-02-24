@@ -11,10 +11,10 @@ import { corsOptions } from './cors-configuration.js';
 import { helmetConfiguration } from './helmet-configuration.js';
 
 import { requestLimit } from '../middlewares/request-limit.js';
-import { errorHandler } from '../middlewares/handle-errors.js';
+import { errorHandler } from '../middlewares/handle-error.js';
 
-import postRoutes from '../src/Post/post.routes.js';
-import commentRoutes from '../src/Comment/comment.routes.js';
+import postRoutes from '../src/post/post.routes.js';
+import commentRoutes from '../src/comment/comment.routes.js';
 
 const BASE_PATH = '/opiniones/v1';
 
@@ -28,6 +28,7 @@ const middlewares = (app) => {
 };
 
 const routes = (app) => {
+
     app.use(`${BASE_PATH}/posts`, postRoutes);
     app.use(`${BASE_PATH}/comments`, commentRoutes);
 

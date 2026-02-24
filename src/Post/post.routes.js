@@ -33,7 +33,7 @@ router.get(
 );
 
 router.put(
-    '/:id',
+    '/update/:id',
     validateJWT,
     validateObjectId,
     validatePostOwner,
@@ -41,7 +41,7 @@ router.put(
 );
 
 router.delete(
-    '/:id',
+    '/delete/:id',
     validateJWT,
     validateObjectId,
     validatePostOwner,
